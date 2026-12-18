@@ -1,0 +1,21 @@
+{
+  "pretrained": "0.3.0",
+  "targets": "efsm",
+  "criterion": "Huber",
+  "huber_delta": 0.1,
+  "energy_loss_ratio": 1.0,
+  "force_loss_ratio": 1.0,
+  "stress_loss_ratio": 0.1,
+  "mag_loss_ratio": 0.1,
+  "optimizer": "Adam",
+  "learning_rate": 0.005,
+  "weight_decay": 0.0,
+  "scheduler": "CosLR",
+  "scheduler_decay_fraction": 0.005,
+  "snapshot_every": 10,
+  "epochs": 200,
+  "batch_size": 64,
+  "val_batch_size": 32,
+  "train_composition_model": true,
+  "predict_batch_size": 16
+}

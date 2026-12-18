@@ -1,0 +1,11 @@
+seed,file,epoch,validation_mae_meV_atom
+0,seed_0.pth,20,28.417824
+1,seed_1.pth,130,25.156374
+2,seed_2.pth,140,25.244065
+3,seed_3.pth,150,25.866903
+4,seed_4.pth,200,25.811377
+5,seed_5.pth,140,24.547908
+6,seed_6.pth,130,25.465697
+7,seed_7.pth,190,25.368658
+8,seed_8.pth,100,24.707855
+9,seed_9.pth,200,26.549039

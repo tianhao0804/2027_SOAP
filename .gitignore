@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+/runs/
+*.log
+*.pkl
+*.tar.gz
+*.zip
